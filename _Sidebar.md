@@ -9,7 +9,8 @@
 - [Decision Process](DECISION_PROCESS)
 
 ### 🧠 Frameworks  
-- [Cognitive Ecology Model](Cognitive-Ecology-Model) *(coming soon)*  
+- [Cognitive Ecology Model](Cognitive-Ecology-Model)
+- [The Five Layers of Cognitive Ecology](CEM-Layers)
 - [Exclusion Feedback Synpraxis](Exclusion-Feedback-Synpraxis) *(coming soon)*  
 - [Regenerative Leadership Framework](Regenerative-Leadership-Framework) *(coming soon)*  
 - [Community Mental Health Tools](Community-Mental-Health-Tools) *(coming soon)*
