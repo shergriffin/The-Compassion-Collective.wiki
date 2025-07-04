@@ -1,1 +1,2 @@
-![TCC_LOGO](https://github.com/user-attachments/assets/74ad48b9-e3fa-48c4-856a-739bc3483edc)
+
+![Mandala (8)](https://github.com/user-attachments/assets/94ed151c-060e-4d20-8647-18092536fbdc)
