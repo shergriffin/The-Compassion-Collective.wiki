@@ -23,6 +23,7 @@
 ### 🗓️ Events  
 - [Awakening to Autism Meetings](Awakening-to-Autism-Meetings) *(notes coming soon)*  
 - [Community Mental Health Circles](Community-Mental-Health-Circles) *(notes coming soon)*
+- [Regenerative Leadership Meeting](Regenerative-Leadership-Meeting) *(notes coming soon)*
 
 ### 🛠️ Technical  
 - [GitHub Repository](https://github.com/the-compassion-collective)  
