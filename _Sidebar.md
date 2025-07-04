@@ -4,7 +4,7 @@
 - [Home](./Home)
 
 ### 💫 About Us  
-- [Mission and Values](./MISSION_AND_VALUES.md)  
+- [Mission and Values](./Consent Based Decision Making.md)  
 - [Shared Agreements](./SHARED_AGREEMENTS.md)  
 - [Decision Process](./DECISION_PROCESS.md)
 
