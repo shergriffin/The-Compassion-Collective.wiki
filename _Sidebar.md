@@ -4,9 +4,9 @@
 - [Home](./Home)
 
 ### 💫 About Us  
-- [Mission and Values](./MISSION_AND_VALUES)  
-- [Shared Agreements](./SHARED_AGREEMENTS)  
-- [Decision Process](./DECISION_PROCESS)
+- [Mission and Values](./MISSION_AND_VALUES.md)  
+- [Shared Agreements](./SHARED_AGREEMENTS.md)  
+- [Decision Process](./DECISION_PROCESS.md)
 
 ### 🧠 Frameworks  
 - Cognitive Ecology Model *(coming soon)*  
@@ -15,18 +15,19 @@
 - Community Mental Health Tools *(coming soon)*
 
 ### 📚 Resources  
-- [Contribution Guide](./CONTRIBUTING)  
+- [Contribution Guide](./CONTRIBUTING.md)  
 - Code of Conduct *(coming soon)*  
 - Governance Overview *(optional)*  
-- [Substack](https://thecompassioncollective.substack.com)
+- [Our Substack](https://substack.com/@thecognitiveecologist?utm_source=user-menu)
 
 ### 🗓️ Events  
 - Awakening to Autism Meetings *(notes coming soon)*  
+- Regenerative Leadership Meeting 
 - Community Mental Health Circles *(notes coming soon)*
 
 ### 🛠️ Technical  
-- [GitHub Repository](https://github.com/your-repo-name)  
-- [README](https://github.com/your-repo-name/README.md)
+- [GitHub Repository](https://github.com/the-compassion-collective)  
+- [README](https://github.com/the-compassion-collective/README.md)
 
 ---
 
