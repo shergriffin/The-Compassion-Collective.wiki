@@ -1,49 +1,65 @@
-# Welcome to The Compassion Collective Wiki
+# 🌿 Welcome to The Compassion Collective Wiki
 
-**Welcome to the official Wiki for The Compassion Collective (TCC).**  
-This Wiki documents our mission, values, governance, frameworks, and collaborative processes. It serves as a resource for contributors, members, and anyone interested in learning about or engaging with TCC.
+Welcome to the official Wiki for **The Compassion Collective (TCC)**.
 
----
-
-## About TCC
-The Compassion Collective is a global community committed to fostering belonging, empowerment, and inclusion. Our work centers on creating compassionate systems that prioritize equity and sustainability.
-
-- **Mission:** To design and implement frameworks that inspire systemic change through compassion and collaboration.
-- **Values:** Belonging, Compassion, Equity, Transparency, Empowerment, and Sustainability.
-
-Learn more on our [Mission and Values](Mission-and-Values.md) page.
+This living archive documents our mission, values, governance, frameworks, and collaborative processes. It serves as a resource for contributors, members, and anyone interested in learning about or engaging with TCC.
 
 ---
 
-## What You’ll Find Here
-1. **Governance:**  
-   Explore the foundational documents that guide our community:
-   - [Mission and Values](Mission-and-Values.md)
-   - [Shared Agreements](Shared-Agreements.md)
-   - [Consent-Based Decision-Making Process](Consent-Based-Decision-Making.md)
+## 🌍 About TCC
 
-2. **Frameworks:**  
-   Discover tools and models designed to support regenerative leadership and community well-being:
-   - [Regenerative Leadership Framework](Regenerative-Leadership.md)
-   - [Community Mental Health Tools](Community-Mental-Health.md)
+The Compassion Collective is a global community committed to fostering belonging, empowerment, and inclusion. Our work centers on creating compassionate systems that prioritize equity, sustainability, and neurodivergent-affirming values.
 
-3. **Events:**  
-   Access notes, resources, and outcomes from our community events:
-   - [Awakening to Autism Meetings](Awakening-to-Autism.md)
-   - [Community Mental Health Support Meetings](Community-Mental-Health-Meetings.md)
+**Mission:**  
+To design and implement frameworks that inspire systemic change through compassion and collaboration.
 
-4. **How to Contribute:**  
-   Learn how to get involved, propose ideas, and collaborate with the collective. Visit our [Contribution Guide](Contribution-Guide.md).
+**Values:**  
+Belonging · Compassion · Equity · Transparency · Empowerment · Sustainability
+
+👉 Learn more on our [Mission and Values](./MISSION_AND_VALUES) page.  
+👉 Visit our Substack: [https://thecompassioncollective.substack.com](https://thecompassioncollective.substack.com)
 
 ---
 
-## Get Started
-- **New to TCC?** Begin with our [Mission and Values](Mission-and-Values.md).  
-- **Looking to contribute?** Check out our [Contribution Guide](Contribution-Guide.md).  
-- **Have questions or feedback?** Contact us at [sher@thecompassioncollective.earth](mailto:sher@thecompassioncollective.earth).
+## 📚 What You’ll Find Here
+
+### 🧭 Governance  
+Foundational documents that guide our community:
+
+- [Mission and Values](./MISSION_AND_VALUES)  
+- [Shared Agreements](./SHARED_AGREEMENTS)  
+- [Consent-Based Decision-Making Process](./DECISION_PROCESS)
+
+### 🧠 Frameworks  
+Tools and models to support regenerative leadership and collective well-being:
+
+- Regenerative Leadership Framework *(coming soon)*  
+- Community Mental Health Tools *(coming soon)*
+
+### 🗓️ Events  
+Notes, resources, and outcomes from past gatherings:
+
+- Awakening to Autism Meetings  
+- Community Mental Health Support Meetings
+
+### 🤝 How to Contribute  
+Learn how to get involved, propose ideas, and collaborate with the collective.  
+See our [Contribution Guide](./CONTRIBUTING).
 
 ---
 
-## About the Wiki
-This Wiki is a living resource, continuously updated to reflect TCC’s evolving work. Contributions and suggestions are welcome! If you’d like to propose edits or additions, please see our [Contribution Guide](Contribution-Guide.md).
+## 🚀 Get Started
+
+🪷 New to TCC? Begin with our [Mission and Values](./MISSION_AND_VALUES).  
+💡 Want to contribute? Visit our [Contribution Guide](./CONTRIBUTING).  
+📬 Questions or feedback? Email us at [sher@thecompassioncollective.earth](mailto:sher@thecompassioncollective.earth).
+
+---
+
+## 🌀 About This Wiki
+
+This Wiki is a living resource—evolving as our work deepens. Contributions and suggestions are always welcome. If you'd like to propose edits or additions, see our [Contribution Guide](./CONTRIBUTING).
+
+Thank you for co-creating this with us.  
+Together, we are practicing the future in real time.
 
