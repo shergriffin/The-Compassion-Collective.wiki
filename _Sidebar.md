@@ -26,4 +26,4 @@
 
 ### 🛠️ Technical  
 - [GitHub Repository](https://github.com/the-compassion-collective)  
-- [Main README](https://github.com/the-compassion-collective/README.md)
+- [Main README](README.md)
