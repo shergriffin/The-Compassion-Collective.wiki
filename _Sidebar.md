@@ -16,8 +16,8 @@
 
 ### 📚 Resources  
 - [Contribution Guide](CONTRIBUTING)  
-- [Code of Conduct](Code-of-Conduct) *(coming soon)*  
-- [Governance Overview](Governance-Overview) *(optional)*  
+- [Code of Conduct](Code-of-Conduct)
+
 - [Our Substack](https://substack.com/@thecognitiveecologist?utm_source=user-menu)
 
 ### 🗓️ Events  
